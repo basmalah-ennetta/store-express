@@ -18,7 +18,7 @@ function workingHours(req, res, next) {
   const hour = now.getHours();
 
   const isWeekday = day >= 1 && day <= 5;
-  const isWorkingHour = hour >= 9 && hour < 23;
+  const isWorkingHour = hour >= 9 && hour < 17;
 
   if (isWeekday && isWorkingHour) {
     console.log("open");
